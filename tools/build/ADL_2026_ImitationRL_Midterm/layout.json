@@ -1,0 +1,7253 @@
+{
+ "slides": [
+  {
+   "index": 1,
+   "cover": true,
+   "title": "Cover",
+   "items": [
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 53.04,
+     "runs": [
+      {
+       "size": 52,
+       "bold": true,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "display",
+       "t": "Midterm Exam · 중간고사"
+      },
+      {
+       "br": true
+      },
+      {
+       "size": 52,
+       "bold": true,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "display",
+       "t": "Imitation Learning and RL on PushT"
+      }
+     ],
+     "nlines": 1,
+     "cls": "h1",
+     "x": 197.28125,
+     "y": 240.53125,
+     "w": 886.421875,
+     "h": 106.0625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2,
+     "runs": [
+      {
+       "size": 32,
+       "bold": true,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "display",
+       "t": "Advanced Deep Learning"
+      }
+     ],
+     "nlines": 1,
+     "cls": "div",
+     "x": 35.5,
+     "y": 419,
+     "w": 960,
+     "h": 35.1875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2,
+     "runs": [
+      {
+       "size": 32,
+       "bold": true,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "display",
+       "t": "Department of Mechanical Engineering"
+      }
+     ],
+     "nlines": 1,
+     "cls": "div",
+     "x": 35.5,
+     "y": 456.1875,
+     "w": 960,
+     "h": 35.1875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2,
+     "runs": [
+      {
+       "size": 32,
+       "bold": true,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "display",
+       "t": "Joo Yong Sim"
+      }
+     ],
+     "nlines": 1,
+     "cls": "div",
+     "x": 35.5,
+     "y": 493.375,
+     "w": 960,
+     "h": 35.1875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.35,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "FFFFFF",
+       "font": "core",
+       "t": "시험 시간 100분 · 총점 100점 · 10문항 — 출제 범위: Learning to Push 강의자료 (59쪽)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub",
+     "x": 35.5,
+     "y": 600,
+     "w": 1000,
+     "h": 28.34375
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "cover": false,
+   "title": "Exam Overview",
+   "items": [
+    {
+     "kind": "rect",
+     "fill": "D9EEFC",
+     "stroke": "2774B8",
+     "sw": 4,
+     "radius": 14,
+     "x": 56,
+     "y": 154,
+     "w": 262,
+     "h": 124
+    },
+    {
+     "kind": "rect",
+     "fill": "FFEBC9",
+     "stroke": "E97820",
+     "sw": 4,
+     "radius": 14,
+     "x": 358,
+     "y": 154,
+     "w": 262,
+     "h": 124
+    },
+    {
+     "kind": "rect",
+     "fill": "E4F4E4",
+     "stroke": "3D8C54",
+     "sw": 4,
+     "radius": 14,
+     "x": 660,
+     "y": 154,
+     "w": 262,
+     "h": 124
+    },
+    {
+     "kind": "rect",
+     "fill": "EADCF5",
+     "stroke": "6D237C",
+     "sw": 4,
+     "radius": 14,
+     "x": 962,
+     "y": 154,
+     "w": 262,
+     "h": 124
+    },
+    {
+     "kind": "rect",
+     "fill": "111111",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0,
+     "x": 318,
+     "y": 212,
+     "w": 22,
+     "h": 8
+    },
+    {
+     "kind": "tri",
+     "fill": "111111",
+     "pts": [
+      [
+       339,
+       203
+      ],
+      [
+       356,
+       216
+      ],
+      [
+       339,
+       229
+      ]
+     ]
+    },
+    {
+     "kind": "rect",
+     "fill": "111111",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0,
+     "x": 620,
+     "y": 212,
+     "w": 22,
+     "h": 8
+    },
+    {
+     "kind": "tri",
+     "fill": "111111",
+     "pts": [
+      [
+       641,
+       203
+      ],
+      [
+       658,
+       216
+      ],
+      [
+       641,
+       229
+      ]
+     ]
+    },
+    {
+     "kind": "rect",
+     "fill": "111111",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0,
+     "x": 922,
+     "y": 212,
+     "w": 22,
+     "h": 8
+    },
+    {
+     "kind": "tri",
+     "fill": "111111",
+     "pts": [
+      [
+       943,
+       203
+      ],
+      [
+       960,
+       216
+      ],
+      [
+       943,
+       229
+      ]
+     ]
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 347.875,
+     "w": 314,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 337,
+     "y": 347.875,
+     "w": 920,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 393.25,
+     "w": 314,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 337,
+     "y": 393.25,
+     "w": 920,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 437.125,
+     "w": 314,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 337,
+     "y": 437.125,
+     "w": 920,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "물리식 유도 · 수치 계산 · 코드 해석 · IL/RL 원리 이해를 평가합니다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 28.0035,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Part A · 40점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "nm",
+     "x": 108.6875,
+     "y": 186.734375,
+     "w": 156.609375,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 24.5295,
+     "runs": [
+      {
+       "size": 21.33,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Rigid Body Physics"
+      }
+     ],
+     "nlines": 1,
+     "cls": "en",
+     "x": 95.703125,
+     "y": 220.734375,
+     "w": 182.578125,
+     "h": 24.515625
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 28.0035,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Part B · 20점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "nm",
+     "x": 409.703125,
+     "y": 186.734375,
+     "w": 158.59375,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 24.5295,
+     "runs": [
+      {
+       "size": 21.33,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "PushT Simulation"
+      }
+     ],
+     "nlines": 1,
+     "cls": "en",
+     "x": 405.609375,
+     "y": 220.734375,
+     "w": 166.78125,
+     "h": 24.515625
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 28.0035,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Part C · 20점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "nm",
+     "x": 711.703125,
+     "y": 186.734375,
+     "w": 158.59375,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 24.5295,
+     "runs": [
+      {
+       "size": 21.33,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Imitation Learning"
+      }
+     ],
+     "nlines": 1,
+     "cls": "en",
+     "x": 706.21875,
+     "y": 220.734375,
+     "w": 169.5625,
+     "h": 24.515625
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 28.0035,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Part D · 20점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "nm",
+     "x": 1013.703125,
+     "y": 186.734375,
+     "w": 158.59375,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "center",
+     "valign": "top",
+     "lh": 24.5295,
+     "runs": [
+      {
+       "size": 21.33,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "core",
+       "t": "Reinforcement Learning"
+      }
+     ],
+     "nlines": 1,
+     "cls": "en",
+     "x": 979.171875,
+     "y": 220.734375,
+     "w": 227.65625,
+     "h": 24.515625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "항목"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 23,
+     "y": 315,
+     "w": 300,
+     "h": 27.875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "내용"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 337,
+     "y": 315,
+     "w": 906,
+     "h": 27.875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "시험 시간 (Time)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 357.875,
+     "w": 300,
+     "h": 28.375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "100분"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 337,
+     "y": 357.875,
+     "w": 906,
+     "h": 28.375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "총점 (Total)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 402.25,
+     "w": 300,
+     "h": 27.875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "100점 · 10문항 (Part A 4문항, Part B–D 각 2문항)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 337,
+     "y": 402.25,
+     "w": 906,
+     "h": 27.875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "출제 범위 (Scope)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 446.125,
+     "w": 300,
+     "h": 27.375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 26.88,
+     "runs": [
+      {
+       "size": 21,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Learning to Push: Imitation Learning and RL on PushT (강의자료 59쪽)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 337,
+     "y": 446.125,
+     "w": 906,
+     "h": 27.375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "규칙"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : 계산기 사용 가능 · "
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "풀이 과정 필수"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " · 수치 답은 소수 셋째 자리까지"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "cover": false,
+   "title": "Problem Map",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 187.953125,
+     "w": 124,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 187.953125,
+     "w": 444,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 187.953125,
+     "w": 104,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 187.953125,
+     "w": 562,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 231.40625,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 231.40625,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 231.40625,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 231.40625,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 273.359375,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 273.359375,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 273.359375,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 273.359375,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 315.3125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 315.3125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 315.3125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 315.3125,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 357.265625,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 357.265625,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 357.265625,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 357.265625,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 399.21875,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 399.21875,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 399.21875,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 399.21875,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 441.171875,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 441.171875,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 441.171875,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 441.171875,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 483.125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 483.125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 483.125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 483.125,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 525.078125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 525.078125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 525.078125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 525.078125,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 567.03125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 567.03125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 567.03125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 567.03125,
+     "w": 562,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10문항과 각 문항이 다루는 강의 슬라이드"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 23,
+     "y": 157,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주제"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 147,
+     "y": 157,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "배점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 591,
+     "y": 157,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "관련 강의 슬라이드"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 695,
+     "y": 157,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 1"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 197.953125,
+     "w": 110,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PD Control and Critical Damping"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 197.953125,
+     "w": 430,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 197.953125,
+     "w": 90,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Substep: PD Pusher, Damping, Integration"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 197.953125,
+     "w": 548,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 2"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 240.40625,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Contact Point Velocity"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 240.40625,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 240.40625,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 4 · Velocity of a Point on a Rigid Body"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 240.40625,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 3"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 282.359375,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Normal Impulse and Angular Motion"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 282.359375,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "12"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 282.359375,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 6 · Collision · Why Contact Height Matters"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 282.359375,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 4"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 324.3125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Coulomb Friction Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 324.3125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "8"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 324.3125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Coulomb Friction Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 324.3125,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "B · 5"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 366.265625,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Floor Damping and Overshoot"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 366.265625,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 366.265625,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 2 · Friction · Scripted Expert"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 366.265625,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "B · 6"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 408.21875,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Physics Substep and Code Interpretation"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 408.21875,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 408.21875,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 1 · Step 5 · Physics Inside One Control Step"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 408.21875,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "C · 7"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 450.171875,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Behavior Cloning and Multimodality"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 450.171875,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 450.171875,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 11 · The Multimodality Problem"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 450.171875,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "C · 8"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 492.125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Diffusion Policy"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 492.125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 492.125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Diffusion Policy (DDPM) in Three Steps"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 492.125,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "D · 9"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 534.078125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Return, Value Function and Advantage"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 534.078125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 534.078125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Steps 13–15 · Return, Value, Advantage"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 534.078125,
+     "w": 548,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "D · 10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 576.03125,
+     "w": 110,
+     "h": 25.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PPO and BC Fine-tuning"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 576.03125,
+     "w": 430,
+     "h": 25.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 576.03125,
+     "w": 90,
+     "h": 25.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Step 17 · PPO · RL from Scratch vs BC → RL"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 695,
+     "y": 576.03125,
+     "w": 548,
+     "h": 25.453125
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "cover": false,
+   "title": "Problem 1 · PD Control and Critical Damping (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 97.71875,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PushT의 pusher는 PD controller에 의해 목표 위치로 움직인다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주어진 조건 (Given)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf a_P=K_p(\\mathbf x^{*}-\\mathbf x_P)-K_d\\mathbf v_P",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33.859375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "K_p=80,\\qquad K_d=18",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 243.65625,
+     "w": 446,
+     "h": 33.859375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "목표 위치 "
+      },
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "x^{*}",
+       "display": false
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "는 고정되어 있다."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 304.515625,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 위치 오차 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "e=x_P-x^{*}",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "에 대한 2차 미분방정식을 유도하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 71.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 자연진동수 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\omega_n",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "과 damping ratio "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\zeta",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 286.203125,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Underdamped, critically damped, overdamped를 비교하고, "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "m": "\\zeta\\approx1",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "을 선택하는 이유"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 346.40625,
+     "w": 730,
+     "h": 71.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Substep: PD Pusher, Damping, Integration"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "cover": false,
+   "title": "Problem 2 · Contact Point Velocity (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 96,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "T 물체의 질량중심 속도와 각속도로 접촉점의 속도를 구한다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주어진 조건 (Given)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf v_G=(1.2,\\,0.4)\\ \\mathrm{m/s},\\quad \\omega=2\\ \\mathrm{rad/s}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf r=(0.3,\\,-0.5)\\ \\mathrm m",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 242.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf r",
+       "display": false
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : 질량중심에서 접촉점까지의 위치벡터"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 302.796875,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "(b)–(c) : "
+      },
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf v_P=(2.0,\\,0)\\ \\mathrm{m/s}",
+       "display": false
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": ", "
+      },
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf n=(1,\\,0)",
+       "display": false
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 348.953125,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 접촉점의 속도 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf v_C",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Pusher 속도가 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf v_P",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": ", normal vector가 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf n",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "일 때, normal relative velocity "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "v_n",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "을 계산하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 251,
+     "w": 730,
+     "h": 72.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 두 물체가 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "접근하는지 분리되는지"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 판단하고 그 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 347.40625,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 4 · Velocity of a Point on a Rigid Body · Contact Velocity and Normal Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "cover": false,
+   "title": "Problem 3 · Normal Impulse and Angular Motion (12점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 137,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "정지한 T를 pusher가 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf v_P=(1,0)\\ \\mathrm{m/s}",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "로 민다 — kinematic pusher, 마찰 없음"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 35.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주어진 조건 (Given)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "m=1\\ \\mathrm{kg},\\quad I_G=0.434\\ \\mathrm{kg\\,m^2}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf r=(-0.25,\\,-0.5)\\ \\mathrm m",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 242.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mathbf n=(1,0),\\qquad e=0",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 283.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "Effective inverse mass"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 343.796875,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "K_n=\\frac1m+\\frac{(\\mathbf r\\times\\mathbf n)^2}{I_G}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 23,
+     "y": 384.59375,
+     "w": 470,
+     "h": 63.984375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Effective inverse mass "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "K_n",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "을 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Normal impulse "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "j_n",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "을 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 251,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 충돌 후 T의 질량중심 속도와 각속도를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 311.203125,
+     "w": 730,
+     "h": 35.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(d) 2점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 접촉점이 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "질량중심 높이"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "에 있다면 회전운동이 어떻게 달라지는지 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 370.40625,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 6 · A Collision: How Big Is the Impulse? · Why Contact Height Matters"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "cover": false,
+   "title": "Problem 4 · Coulomb Friction Impulse (8점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 96,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Normal impulse를 적용한 직후, 접선 방향으로 아직 미끄러지고 있다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주어진 조건 (Given)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "v_t=1.5\\ \\mathrm{m/s},\\quad K_t=0.75\\ \\mathrm{kg^{-1}}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\mu=0.4,\\quad j_n=3\\ \\mathrm{N\\,s}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 242.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 2점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Sliding velocity를 완전히 없애는 이상적인 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "j_t^{*}",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 71.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "Coulomb friction limit"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "을 적용하여 실제 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "j_t",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 구하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 286.203125,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 접선 방향 상대속도가 완전히 0이 되는지 판단하고, 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 346.40625,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Coulomb Friction Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "cover": false,
+   "title": "Problem 5 · Floor Damping and Overshoot (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 78.578125,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "T 물체가 바닥 위에서 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "v_0=0.9\\ \\mathrm{m/s}",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "로 미끄러지고 있다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 35.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "Viscous damping 모델 (바닥 마찰)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\frac{dv}{dt}=-c_v\\,v,\\qquad c_v=3\\ \\mathrm{s^{-1}}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 56.578125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 이후 더 이상 외력이 작용하지 않는다."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 285.375,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "v(t)",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 구하고, "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "t=0.5\\ \\mathrm s",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "에서의 속도를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " T가 추가로 이동하는 총거리를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 251,
+     "w": 730,
+     "h": 35.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Scripted expert가 목표 위치에 가까워질수록 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "pusher의 움직임을 느리게"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 만드는 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 310.203125,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 2 · Friction Slows a Sliding Body · Scripted Expert"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "cover": false,
+   "title": "Problem 6 · Physics Substep and Code Interpretation (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 150,
+     "w": 4,
+     "h": 311.1875,
+     "fill": "B4C3D6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PushT simulator의 일부 코드 — 한 frame을 여러 physics substep으로 나눈다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 19.2,
+     "runs": [
+      {
+       "size": 16,
+       "bold": true,
+       "italic": false,
+       "color": "2774B8",
+       "font": "core",
+       "t": "PushT simulator · advance()"
+      }
+     ],
+     "nlines": 1,
+     "cls": "cap",
+     "x": 41,
+     "y": 150,
+     "w": 470,
+     "h": 19.1875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "def advance(self, frame_dt):"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 177.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "    n = max(1, int(round("
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 205.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "        frame_dt / self.physics_dt"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 233.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "    )))"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 261.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "    self._j_sum[:] = 0.0"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 289.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "    for _ in range(n):"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 345.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "        self.substep(self.physics_dt)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 373.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28,
+     "runs": [
+      {
+       "size": 20,
+       "bold": false,
+       "italic": false,
+       "color": "111111",
+       "font": "mono",
+       "t": "    F = self._j_sum / (n * self.physics_dt)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "code",
+     "x": 41,
+     "y": 429.1875,
+     "w": 470,
+     "h": 28
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 545,
+     "y": 150,
+     "w": 712,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "frame_dt"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " = 0.1 s, "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "physics_dt"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " = 0.005 s일 때 "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "substep()"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "은 몇 번 실행되는가?"
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 545,
+     "y": 190.796875,
+     "w": 712,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "substep()"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "이 semi-implicit Euler를 사용할 때, 위치와 속도 중 무엇을 먼저 업데이트하는가? 수식과 함께 설명하시오."
+      }
+     ],
+     "nlines": 3,
+     "cls": "def",
+     "x": 545,
+     "y": 285.203125,
+     "w": 712,
+     "h": 105.609375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "_j_sum"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " = "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "(0.6,\\,0)\\ \\mathrm{N\\,s}",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "일 때 평균 contact force "
+      },
+      {
+       "size": 23,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "mono",
+       "t": "F"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하고, "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "왜 impulse를 시간으로 나누는지"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 545,
+     "y": 414.8125,
+     "w": 712,
+     "h": 71.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 1 · Newton's Law in Discrete Time · Step 5 · Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "cover": false,
+   "title": "Problem 7 · Behavior Cloning and Multimodality (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 193.6875,
+     "w": 4,
+     "h": 55,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "로봇은 T의 왼쪽 또는 오른쪽을 돌아서 목표에 접근할 수 있다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "같은 observation "
+      },
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "m": "o",
+       "display": false
+      },
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "에 대한 expert 행동"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 31.6875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "a_1=(-1,\\,0),\\qquad a_2=(1,\\,0)",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 204.6875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "각 행동은 50%의 확률로 선택되었다."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 264.6875,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Mean Squared Error (MSE)를 최소화하는 deterministic Behavior Cloning policy의 출력 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\pi_\\phi(o)",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 3,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 106.609375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 계산된 행동이 실제 PushT task에서 실패할 수 있는 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 321.40625,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Diffusion Policy가 이러한 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "multimodality 문제"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 해결할 수 있는 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 415.8125,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 11 · Behavior Cloning and Its Weak Spot · The Multimodality Problem"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "cover": false,
+   "title": "Problem 8 · Diffusion Policy (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 55,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Action chunk에 noise를 더하고, network가 그 noise를 제거하는 법을 학습한다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "Forward diffusion"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "a^k=\\sqrt{\\overline{\\alpha}_k}\\,a^0+\\sqrt{1-\\overline{\\alpha}_k}\\,\\epsilon",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\epsilon\\sim\\mathcal N(0,I)",
+       "display": false
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 261.796875,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) : "
+      },
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "a^0=2,\\ \\ \\overline{\\alpha}_k=0.64,\\ \\ \\epsilon=-1",
+       "display": false
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 307.953125,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 주어진 값으로 "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "a^k",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Diffusion Policy의 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "noise prediction loss"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 수식으로 나타내고, neural network가 무엇을 학습하는지 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 251,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Diffusion Policy의 inference 과정과 일반적인 MLP Behavior Cloning의 inference 과정을 비교하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 527,
+     "y": 345.40625,
+     "w": 730,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Diffusion Policy (DDPM) in Three Steps · Equation ↔ Code"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "cover": false,
+   "title": "Problem 9 · Return, Value Function and Advantage (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 55,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 348.75,
+     "w": 4,
+     "h": 55,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "RL agent가 세 단계의 reward를 받고 episode가 종료된다"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "(a) Reward와 discount"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "r_0=1,\\quad r_1=2,\\quad r_2=3,\\quad \\gamma=0.9",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 26.4,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "t=2",
+       "display": false
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " 이후 episode 종료"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 261.796875,
+     "w": 470,
+     "h": 32.15625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "(b) 다음 상태"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 307.953125,
+     "w": 470,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "r_t=1,\\quad V(s_t)=2,\\quad V(s_{t+1})=3",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 359.75,
+     "w": 446,
+     "h": 33
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 527,
+     "y": 150,
+     "w": 730,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Discounted return "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "G_0",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 190.796875,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " TD error "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\delta_t",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 계산하시오."
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 527,
+     "y": 251,
+     "w": 730,
+     "h": 36.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " Advantage "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "A^\\pi(s,a)",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "의 의미를 설명하고, "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "positive / negative advantage"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "가 policy update에 미치는 영향을 설명하시오."
+      }
+     ],
+     "nlines": 3,
+     "cls": "def",
+     "x": 527,
+     "y": 311.203125,
+     "w": 730,
+     "h": 106.609375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 13 · Return · Step 14 · Value Function · Step 15 · Advantage and GAE"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "cover": false,
+   "title": "Problem 10 · PPO and BC Fine-tuning (10점)",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 190.796875,
+     "w": 4,
+     "h": 144.46875,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PPO는 probability ratio를 clipping한 objective를 사용한다 ("
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\epsilon=0.2",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": ")"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 35.203125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "Clipped objective"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 23,
+     "y": 150,
+     "w": 600,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "L^{\\mathrm{CLIP}}=\\mathbb E\\Big[\\min\\big(\\rho_t\\hat A_t,\\ \\operatorname{clip}(\\rho_t,1-\\epsilon,1+\\epsilon)\\,\\hat A_t\\big)\\Big]",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 201.796875,
+     "w": 576,
+     "h": 49.5
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 36.25,
+     "runs": [
+      {
+       "size": 27.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\rho_t=\\frac{\\pi_\\phi(a_t\\mid s_t)}{\\pi_{\\mathrm{old}}(a_t\\mid s_t)}",
+       "display": true
+      }
+     ],
+     "nlines": 1,
+     "cls": "eq",
+     "x": 47,
+     "y": 259.296875,
+     "w": 576,
+     "h": 64.96875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 28.8,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항 (Questions)"
+      }
+     ],
+     "nlines": 1,
+     "cls": "sub-h",
+     "x": 657,
+     "y": 150,
+     "w": 600,
+     "h": 28.796875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(a) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " "
+      },
+      {
+       "size": 29.337,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "m": "\\rho_t=1.5,\\ \\hat A_t=2",
+       "display": false
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "일 때 clipped objective의 괄호 안 값을 계산하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 657,
+     "y": 190.796875,
+     "w": 600,
+     "h": 72.1875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(b) 3점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " PPO에서 probability ratio를 clipping하는 이유를 설명하시오."
+      }
+     ],
+     "nlines": 2,
+     "cls": "def",
+     "x": 657,
+     "y": 286.984375,
+     "w": 600,
+     "h": 70.40625
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 35.2044,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "(c) 4점"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " BC로 학습한 policy를 PPO로 fine-tuning하는 것이 "
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "처음부터 PPO를 학습하는 것보다 유리할 수 있는 이유"
+      },
+      {
+       "size": 26.67,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "를 설명하시오."
+      }
+     ],
+     "nlines": 3,
+     "cls": "def",
+     "x": 657,
+     "y": 381.390625,
+     "w": 600,
+     "h": 105.609375
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 32.16,
+     "runs": [
+      {
+       "size": 24,
+       "bold": true,
+       "italic": true,
+       "color": "000000",
+       "font": "core",
+       "t": "관련 강의"
+      },
+      {
+       "size": 24,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": " : Step 17 · From Policy Gradient to PPO · RL from Scratch vs BC → RL"
+      }
+     ],
+     "nlines": 1,
+     "cls": "def",
+     "x": 23,
+     "y": 645.84375,
+     "w": 1234,
+     "h": 32.15625
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "cover": false,
+   "title": "Self-Grading Answer Sheet",
+   "items": [
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 187.953125,
+     "w": 124,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 187.953125,
+     "w": 444,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 187.953125,
+     "w": 104,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 187.953125,
+     "w": 134,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 187.953125,
+     "w": 428,
+     "h": 2,
+     "fill": "203864",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 231.40625,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 231.40625,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 231.40625,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 231.40625,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 231.40625,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 273.359375,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 273.359375,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 273.359375,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 273.359375,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 273.359375,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 315.3125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 315.3125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 315.3125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 315.3125,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 315.3125,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 357.265625,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 357.265625,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 357.265625,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 357.265625,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 357.265625,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 399.21875,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 399.21875,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 399.21875,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 399.21875,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 399.21875,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 441.171875,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 441.171875,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 441.171875,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 441.171875,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 441.171875,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 483.125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 483.125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 483.125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 483.125,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 483.125,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 525.078125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 525.078125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 525.078125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 525.078125,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 525.078125,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 567.03125,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 567.03125,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 567.03125,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 567.03125,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 567.03125,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 23,
+     "y": 608.984375,
+     "w": 124,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 147,
+     "y": 608.984375,
+     "w": 444,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 591,
+     "y": 608.984375,
+     "w": 104,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 695,
+     "y": 608.984375,
+     "w": 134,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "rect",
+     "x": 829,
+     "y": 608.984375,
+     "w": 428,
+     "h": 1,
+     "fill": "E7E6E6",
+     "stroke": null,
+     "sw": 0,
+     "radius": 0
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "top",
+     "lh": 30.6705,
+     "runs": [
+      {
+       "size": 26.67,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "정답은 먼저 공개하지 않습니다 — 직접 풀고 채점·해설을 요청하세요"
+      }
+     ],
+     "nlines": 1,
+     "cls": "lead",
+     "x": 48.390625,
+     "y": 98,
+     "w": 1191.609375,
+     "h": 30.671875
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "문항"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 23,
+     "y": 157,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "주제"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 147,
+     "y": 157,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "배점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 591,
+     "y": 157,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "득점"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 695,
+     "y": 157,
+     "w": 120,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "bottom",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "203864",
+       "font": "core",
+       "t": "메모"
+      }
+     ],
+     "nlines": 1,
+     "cls": "th",
+     "x": 829,
+     "y": 157,
+     "w": 414,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 1"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 197.953125,
+     "w": 110,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PD Control and Critical Damping"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 197.953125,
+     "w": 430,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 197.953125,
+     "w": 90,
+     "h": 26.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 2"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 240.40625,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Contact Point Velocity"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 240.40625,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 240.40625,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 3"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 282.359375,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Normal Impulse and Angular Motion"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 282.359375,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "12"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 282.359375,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "A · 4"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 324.3125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Coulomb Friction Impulse"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 324.3125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "8"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 324.3125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "B · 5"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 366.265625,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Floor Damping and Overshoot"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 366.265625,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 366.265625,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "B · 6"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 408.21875,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Physics Substep and Code Interpretation"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 408.21875,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 408.21875,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "C · 7"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 450.171875,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Behavior Cloning and Multimodality"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 450.171875,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 450.171875,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "C · 8"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 492.125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Diffusion Policy"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 492.125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 492.125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "D · 9"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 534.078125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "Return, Value Function and Advantage"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 534.078125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 534.078125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "D · 10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 576.03125,
+     "w": 110,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "PPO and BC Fine-tuning"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 147,
+     "y": 576.03125,
+     "w": 430,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": false,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "10"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 576.03125,
+     "w": 90,
+     "h": 25.953125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "000000",
+       "font": "core",
+       "t": "합계"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 23,
+     "y": 617.984375,
+     "w": 110,
+     "h": 25.453125
+    },
+    {
+     "kind": "text",
+     "align": "left",
+     "valign": "middle",
+     "lh": 24.96,
+     "runs": [
+      {
+       "size": 19.5,
+       "bold": true,
+       "italic": false,
+       "color": "FF0000",
+       "font": "core",
+       "t": "100"
+      }
+     ],
+     "nlines": 1,
+     "cls": "td",
+     "x": 591,
+     "y": 617.984375,
+     "w": 90,
+     "h": 25.453125
+    }
+   ]
+  }
+ ]
+}

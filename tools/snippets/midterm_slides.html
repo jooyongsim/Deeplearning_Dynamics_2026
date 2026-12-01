@@ -1,0 +1,344 @@
+<!-- ====================================================================== 01 -->
+<section class="slide cover" data-title="Cover">
+  <div class="rule top"></div><div class="rule bot"></div>
+  <img class="mark-lg" src="assets/logo/smwu-logo-mark-mono.png" alt="">
+  <div class="title-box">
+    <h1>Midterm Exam · 중간고사<br>Imitation Learning and RL on PushT</h1>
+  </div>
+  <div class="meta"><div>Advanced Deep Learning</div><div>Department of Mechanical Engineering</div><div>Joo Yong Sim</div></div>
+  <div class="sub">시험 시간 100분 · 총점 100점 · 10문항 — 출제 범위: Learning to Push 강의자료 (59쪽)</div>
+</section>
+
+<!-- ====================================================================== 02 -->
+<section class="slide" data-title="Exam Overview">
+  <p class="lead">물리식 유도 · 수치 계산 · 코드 해석 · IL/RL 원리 이해를 평가합니다</p>
+  <div class="content">
+    <div class="row" style="margin-top:4px">
+      <div class="blk t-blue" style="width:262px;height:124px"><span class="nm">Part A · 40점</span><span class="en">Rigid Body Physics</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-orange" style="width:262px;height:124px"><span class="nm">Part B · 20점</span><span class="en">PushT Simulation</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-green" style="width:262px;height:124px"><span class="nm">Part C · 20점</span><span class="en">Imitation Learning</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-purple" style="width:262px;height:124px"><span class="nm">Part D · 20점</span><span class="en">Reinforcement Learning</span></div>
+    </div>
+    <table class="t" style="margin-top:30px">
+      <tr><th style="width:300px">항목</th><th>내용</th></tr>
+      <tr><td>시험 시간 (Time)</td><td>100분</td></tr>
+      <tr><td>총점 (Total)</td><td>100점 · 10문항 (Part A 4문항, Part B–D 각 2문항)</td></tr>
+      <tr><td>출제 범위 (Scope)</td><td>Learning to Push: Imitation Learning and RL on PushT (강의자료 59쪽)</td></tr>
+    </table>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>규칙</b> : 계산기 사용 가능 · <span class="red">풀이 과정 필수</span> · 수치 답은 소수 셋째 자리까지</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 03 -->
+<section class="slide" data-title="Problem Map">
+  <p class="lead">10문항과 각 문항이 다루는 강의 슬라이드</p>
+  <div class="content">
+    <table class="t sm">
+      <tr><th style="width:110px">문항</th><th style="width:430px">주제</th><th style="width:90px">배점</th><th>관련 강의 슬라이드</th></tr>
+      <tr><td>A · 1</td><td>PD Control and Critical Damping</td><td>10</td><td>Substep: PD Pusher, Damping, Integration</td></tr>
+      <tr><td>A · 2</td><td>Contact Point Velocity</td><td>10</td><td>Step 4 · Velocity of a Point on a Rigid Body</td></tr>
+      <tr><td>A · 3</td><td>Normal Impulse and Angular Motion</td><td>12</td><td>Step 6 · Collision · Why Contact Height Matters</td></tr>
+      <tr><td>A · 4</td><td>Coulomb Friction Impulse</td><td>8</td><td>Coulomb Friction Impulse</td></tr>
+      <tr><td>B · 5</td><td>Floor Damping and Overshoot</td><td>10</td><td>Step 2 · Friction · Scripted Expert</td></tr>
+      <tr><td>B · 6</td><td>Physics Substep and Code Interpretation</td><td>10</td><td>Step 1 · Step 5 · Physics Inside One Control Step</td></tr>
+      <tr><td>C · 7</td><td>Behavior Cloning and Multimodality</td><td>10</td><td>Step 11 · The Multimodality Problem</td></tr>
+      <tr><td>C · 8</td><td>Diffusion Policy</td><td>10</td><td>Diffusion Policy (DDPM) in Three Steps</td></tr>
+      <tr><td>D · 9</td><td>Return, Value Function and Advantage</td><td>10</td><td>Steps 13–15 · Return, Value, Advantage</td></tr>
+      <tr><td>D · 10</td><td>PPO and BC Fine-tuning</td><td>10</td><td>Step 17 · PPO · RL from Scratch vs BC → RL</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ====================================================================== 04 -->
+<section class="slide" data-title="Problem 1 · PD Control and Critical Damping (10점)">
+  <p class="lead">PushT의 pusher는 PD controller에 의해 목표 위치로 움직인다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\mathbf a_P=K_p(\mathbf x^{*}-\mathbf x_P)-K_d\mathbf v_P\]</div>
+          <div class="eq sm">\[K_p=80,\qquad K_d=18\]</div>
+        </div>
+        <p class="def">목표 위치 \(x^{*}\)는 고정되어 있다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> 위치 오차 \(e=x_P-x^{*}\)에 대한 2차 미분방정식을 유도하시오.</p>
+        <p class="def"><b>(b) 3점</b> 자연진동수 \(\omega_n\)과 damping ratio \(\zeta\)를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Underdamped, critically damped, overdamped를 비교하고, <span class="red">\(\zeta\approx1\)을 선택하는 이유</span>를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Substep: PD Pusher, Damping, Integration</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 05 -->
+<section class="slide" data-title="Problem 2 · Contact Point Velocity (10점)">
+  <p class="lead">T 물체의 질량중심 속도와 각속도로 접촉점의 속도를 구한다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\mathbf v_G=(1.2,\,0.4)\ \mathrm{m/s},\quad \omega=2\ \mathrm{rad/s}\]</div>
+          <div class="eq sm">\[\mathbf r=(0.3,\,-0.5)\ \mathrm m\]</div>
+        </div>
+        <p class="def">\(\mathbf r\) : 질량중심에서 접촉점까지의 위치벡터</p>
+        <p class="def">(b)–(c) : \(\mathbf v_P=(2.0,\,0)\ \mathrm{m/s}\), \(\mathbf n=(1,\,0)\)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 4점</b> 접촉점의 속도 \(\mathbf v_C\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Pusher 속도가 \(\mathbf v_P\), normal vector가 \(\mathbf n\)일 때, normal relative velocity \(v_n\)을 계산하시오.</p>
+        <p class="def"><b>(c) 3점</b> 두 물체가 <span class="red">접근하는지 분리되는지</span> 판단하고 그 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 4 · Velocity of a Point on a Rigid Body · Contact Velocity and Normal Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 06 -->
+<section class="slide" data-title="Problem 3 · Normal Impulse and Angular Motion (12점)">
+  <p class="lead">정지한 T를 pusher가 \(\mathbf v_P=(1,0)\ \mathrm{m/s}\)로 민다 — kinematic pusher, 마찰 없음</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[m=1\ \mathrm{kg},\quad I_G=0.434\ \mathrm{kg\,m^2}\]</div>
+          <div class="eq sm">\[\mathbf r=(-0.25,\,-0.5)\ \mathrm m\]</div>
+          <div class="eq sm">\[\mathbf n=(1,0),\qquad e=0\]</div>
+        </div>
+        <p class="sub-h">Effective inverse mass</p>
+        <div class="eq sm">\[K_n=\frac1m+\frac{(\mathbf r\times\mathbf n)^2}{I_G}\]</div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Effective inverse mass \(K_n\)을 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Normal impulse \(j_n\)을 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> 충돌 후 T의 질량중심 속도와 각속도를 계산하시오.</p>
+        <p class="def"><b>(d) 2점</b> 접촉점이 <span class="red">질량중심 높이</span>에 있다면 회전운동이 어떻게 달라지는지 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 6 · A Collision: How Big Is the Impulse? · Why Contact Height Matters</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 07 -->
+<section class="slide" data-title="Problem 4 · Coulomb Friction Impulse (8점)">
+  <p class="lead">Normal impulse를 적용한 직후, 접선 방향으로 아직 미끄러지고 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[v_t=1.5\ \mathrm{m/s},\quad K_t=0.75\ \mathrm{kg^{-1}}\]</div>
+          <div class="eq sm">\[\mu=0.4,\quad j_n=3\ \mathrm{N\,s}\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 2점</b> Sliding velocity를 완전히 없애는 이상적인 \(j_t^{*}\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> <span class="red">Coulomb friction limit</span>을 적용하여 실제 \(j_t\)를 구하시오.</p>
+        <p class="def"><b>(c) 3점</b> 접선 방향 상대속도가 완전히 0이 되는지 판단하고, 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Coulomb Friction Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 08 -->
+<section class="slide" data-title="Problem 5 · Floor Damping and Overshoot (10점)">
+  <p class="lead">T 물체가 바닥 위에서 \(v_0=0.9\ \mathrm{m/s}\)로 미끄러지고 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">Viscous damping 모델 (바닥 마찰)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\frac{dv}{dt}=-c_v\,v,\qquad c_v=3\ \mathrm{s^{-1}}\]</div>
+        </div>
+        <p class="def">(b) 이후 더 이상 외력이 작용하지 않는다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> \(v(t)\)를 구하고, \(t=0.5\ \mathrm s\)에서의 속도를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> T가 추가로 이동하는 총거리를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Scripted expert가 목표 위치에 가까워질수록 <span class="red">pusher의 움직임을 느리게</span> 만드는 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 2 · Friction Slows a Sliding Body · Scripted Expert</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 09 -->
+<section class="slide" data-title="Problem 6 · Physics Substep and Code Interpretation (10점)">
+  <p class="lead">PushT simulator의 일부 코드 — 한 frame을 여러 physics substep으로 나눈다</p>
+  <div class="content">
+    <div class="two">
+      <div class="codebox" style="flex:none;width:470px">
+        <p class="cap code-file">PushT simulator · advance()</p>
+        <p class="code">def advance(self, frame_dt):</p>
+        <p class="code">    n = max(1, int(round(</p>
+        <p class="code">        frame_dt / self.physics_dt</p>
+        <p class="code">    )))</p>
+        <p class="code">    self._j_sum[:] = 0.0</p>
+        <p class="code"> </p>
+        <p class="code">    for _ in range(n):</p>
+        <p class="code">        self.substep(self.physics_dt)</p>
+        <p class="code"> </p>
+        <p class="code">    F = self._j_sum / (n * self.physics_dt)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> <code>frame_dt</code> = 0.1 s, <code>physics_dt</code> = 0.005 s일 때 <code>substep()</code>은 몇 번 실행되는가?</p>
+        <p class="def"><b>(b) 3점</b> <code>substep()</code>이 semi-implicit Euler를 사용할 때, 위치와 속도 중 무엇을 먼저 업데이트하는가? 수식과 함께 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> <code>_j_sum</code> = \((0.6,\,0)\ \mathrm{N\,s}\)일 때 평균 contact force <code>F</code>를 계산하고, <span class="red">왜 impulse를 시간으로 나누는지</span> 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 1 · Newton's Law in Discrete Time · Step 5 · Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 10 -->
+<section class="slide" data-title="Problem 7 · Behavior Cloning and Multimodality (10점)">
+  <p class="lead">로봇은 T의 왼쪽 또는 오른쪽을 돌아서 목표에 접근할 수 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">같은 observation \(o\)에 대한 expert 행동</p>
+        <div class="eqbox">
+          <div class="eq sm">\[a_1=(-1,\,0),\qquad a_2=(1,\,0)\]</div>
+        </div>
+        <p class="def">각 행동은 50%의 확률로 선택되었다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Mean Squared Error (MSE)를 최소화하는 deterministic Behavior Cloning policy의 출력 \(\pi_\phi(o)\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> 계산된 행동이 실제 PushT task에서 실패할 수 있는 이유를 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> Diffusion Policy가 이러한 <span class="red">multimodality 문제</span>를 해결할 수 있는 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 11 · Behavior Cloning and Its Weak Spot · The Multimodality Problem</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 11 -->
+<section class="slide" data-title="Problem 8 · Diffusion Policy (10점)">
+  <p class="lead">Action chunk에 noise를 더하고, network가 그 noise를 제거하는 법을 학습한다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">Forward diffusion</p>
+        <div class="eqbox">
+          <div class="eq sm">\[a^k=\sqrt{\overline{\alpha}_k}\,a^0+\sqrt{1-\overline{\alpha}_k}\,\epsilon\]</div>
+        </div>
+        <p class="def">\(\epsilon\sim\mathcal N(0,I)\)</p>
+        <p class="def">(a) : \(a^0=2,\ \ \overline{\alpha}_k=0.64,\ \ \epsilon=-1\)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> 주어진 값으로 \(a^k\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Diffusion Policy의 <span class="red">noise prediction loss</span>를 수식으로 나타내고, neural network가 무엇을 학습하는지 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> Diffusion Policy의 inference 과정과 일반적인 MLP Behavior Cloning의 inference 과정을 비교하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Diffusion Policy (DDPM) in Three Steps · Equation ↔ Code</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 12 -->
+<section class="slide" data-title="Problem 9 · Return, Value Function and Advantage (10점)">
+  <p class="lead">RL agent가 세 단계의 reward를 받고 episode가 종료된다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">(a) Reward와 discount</p>
+        <div class="eqbox">
+          <div class="eq sm">\[r_0=1,\quad r_1=2,\quad r_2=3,\quad \gamma=0.9\]</div>
+        </div>
+        <p class="def">\(t=2\) 이후 episode 종료</p>
+        <p class="sub-h">(b) 다음 상태</p>
+        <div class="eqbox">
+          <div class="eq sm">\[r_t=1,\quad V(s_t)=2,\quad V(s_{t+1})=3\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Discounted return \(G_0\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> TD error \(\delta_t\)를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Advantage \(A^\pi(s,a)\)의 의미를 설명하고, <span class="red">positive / negative advantage</span>가 policy update에 미치는 영향을 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 13 · Return · Step 14 · Value Function · Step 15 · Advantage and GAE</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 13 -->
+<section class="slide" data-title="Problem 10 · PPO and BC Fine-tuning (10점)">
+  <p class="lead">PPO는 probability ratio를 clipping한 objective를 사용한다 (\(\epsilon=0.2\))</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:600px">
+        <p class="sub-h">Clipped objective</p>
+        <div class="eqbox">
+          <div class="eq sm">\[L^{\mathrm{CLIP}}=\mathbb E\Big[\min\big(\rho_t\hat A_t,\ \operatorname{clip}(\rho_t,1-\epsilon,1+\epsilon)\,\hat A_t\big)\Big]\]</div>
+          <div class="eq sm">\[\rho_t=\frac{\pi_\phi(a_t\mid s_t)}{\pi_{\mathrm{old}}(a_t\mid s_t)}\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> \(\rho_t=1.5,\ \hat A_t=2\)일 때 clipped objective의 괄호 안 값을 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> PPO에서 probability ratio를 clipping하는 이유를 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> BC로 학습한 policy를 PPO로 fine-tuning하는 것이 <span class="red">처음부터 PPO를 학습하는 것보다 유리할 수 있는 이유</span>를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 17 · From Policy Gradient to PPO · RL from Scratch vs BC → RL</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 14 -->
+<section class="slide" data-title="Self-Grading Answer Sheet">
+  <p class="lead">정답은 먼저 공개하지 않습니다 — 직접 풀고 채점·해설을 요청하세요</p>
+  <div class="content">
+    <table class="t sm">
+      <tr><th style="width:110px">문항</th><th style="width:430px">주제</th><th style="width:90px">배점</th><th style="width:120px">득점</th><th>메모</th></tr>
+      <tr><td>A · 1</td><td>PD Control and Critical Damping</td><td>10</td><td></td><td></td></tr>
+      <tr><td>A · 2</td><td>Contact Point Velocity</td><td>10</td><td></td><td></td></tr>
+      <tr><td>A · 3</td><td>Normal Impulse and Angular Motion</td><td>12</td><td></td><td></td></tr>
+      <tr><td>A · 4</td><td>Coulomb Friction Impulse</td><td>8</td><td></td><td></td></tr>
+      <tr><td>B · 5</td><td>Floor Damping and Overshoot</td><td>10</td><td></td><td></td></tr>
+      <tr><td>B · 6</td><td>Physics Substep and Code Interpretation</td><td>10</td><td></td><td></td></tr>
+      <tr><td>C · 7</td><td>Behavior Cloning and Multimodality</td><td>10</td><td></td><td></td></tr>
+      <tr><td>C · 8</td><td>Diffusion Policy</td><td>10</td><td></td><td></td></tr>
+      <tr><td>D · 9</td><td>Return, Value Function and Advantage</td><td>10</td><td></td><td></td></tr>
+      <tr><td>D · 10</td><td>PPO and BC Fine-tuning</td><td>10</td><td></td><td></td></tr>
+      <tr><td><b>합계</b></td><td></td><td><b class="red">100</b></td><td></td><td></td></tr>
+    </table>
+  </div>
+</section>

@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADL 2026 · PushT Midterm Exam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+/* ==========================================================================
+   AMSL Lecture Design System — tokens (copied from tokens/*.css)
+   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Arimo:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@font-face{font-family:"Pretendard";font-style:normal;font-weight:600;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2/Pretendard-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Pretendard";font-style:normal;font-weight:900;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2/Pretendard-Black.woff2") format("woff2")}
+
+:root{
+  --navy-900:#203864; --navy-700:#2774B8; --navy-400:#5B9BD5;
+  --navy-200:#B4C3D6; --navy-050:#D9EEFC;
+  --ink-1000:#000000; --ink-900:#111111; --ink-600:#404040; --ink-300:#A5A5A5;
+  --paper-200:#E7E6E6; --paper-000:#FFFFFF;
+  --dia-blue-fill:#D9EEFC;   --dia-blue-line:#2774B8;
+  --dia-green-fill:#E4F4E4;  --dia-green-line:#3D8C54;
+  --dia-orange-fill:#FFEBC9; --dia-orange-line:#E97820;
+  --dia-purple-fill:#EADCF5; --dia-purple-line:#6D237C;
+  --emphasis-red:#FF0000;
+  --font-display:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  --font-core:Arial,"Arimo","Malgun Gothic",Helvetica,sans-serif;
+  --font-hangul:"Noto Sans KR","Malgun Gothic",sans-serif;
+  --font-mono:Consolas,"Courier New",monospace;
+  --type-slide-title:37.33px; --type-lead:26.67px;
+  --type-body-1:32px; --type-body-2:26.67px; --type-body-3:24px;
+  --type-diagram-ko:26.67px; --type-diagram-en:21.33px;
+  --type-footer:16px; --type-slide-number:24px;
+  --radius-block:14px; --stroke-diagram:4px; --stroke-arrow:8px;
+}
+
+/* ========================================================== viewer chrome */
+html,body{margin:0;height:100%;background:var(--paper-200);font-family:var(--font-core)}
+#viewport{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#deck{width:1280px;height:720px;transform-origin:center center;position:relative}
+.slide{position:absolute;inset:0;width:1280px;height:720px;background:var(--paper-000);overflow:hidden;display:none}
+.slide.is-active{display:block}
+#hud{position:fixed;right:10px;top:6px;z-index:40;font:400 13px var(--font-core);color:var(--ink-600);
+     background:rgba(255,255,255,.9);padding:3px 8px;border:1px solid var(--navy-200)}
+#hud b{color:var(--navy-900)}
+#help{position:fixed;left:10px;top:6px;z-index:40;font:400 12.5px var(--font-core);color:var(--ink-600);
+      background:rgba(255,255,255,.9);padding:3px 8px;border:1px solid var(--navy-200);transition:opacity .4s}
+#help.faded{opacity:0;pointer-events:none}
+
+body.overview #viewport{align-items:flex-start;justify-content:flex-start;overflow:auto;padding:18px}
+body.overview #deck{width:auto;height:auto;transform:none!important;display:grid;
+     grid-template-columns:repeat(auto-fill,320px);gap:14px}
+body.overview .slide{position:relative;display:block;inset:auto;
+     transform:scale(.25);transform-origin:top left;width:1280px;height:720px;
+     margin:0 -960px -540px 0;outline:1px solid var(--navy-200);cursor:pointer}
+body.overview .slide.is-active{outline:3px solid var(--navy-900)}
+
+/* ==================================================== content-slide chrome */
+.bar{position:absolute;left:20.9px;top:13.5px;width:9.8px;height:63.4px;background:var(--navy-900)}
+.slide > h2{position:absolute;left:46px;top:13.5px;right:88px;height:63.4px;margin:0;display:flex;
+     align-items:center;font:700 var(--type-slide-title)/.9 var(--font-core);
+     color:var(--navy-900);letter-spacing:-.01em}
+.mark{position:absolute;left:1198.7px;top:14.4px;width:62px;height:62px;opacity:.5;
+     filter:grayscale(1) brightness(1.1) sepia(1) hue-rotate(178deg) saturate(3.2)}
+.foot{position:absolute;left:0;right:0;top:694.2px;height:26.5px;background:var(--navy-900)}
+.foot-num-band{position:absolute;right:0;top:694.2px;width:331.6px;height:26.5px;background:var(--navy-200)}
+.foot-credit{position:absolute;left:8px;top:694.2px;height:26.5px;display:flex;align-items:center;
+     font:italic 700 var(--type-footer)/1 var(--font-core);color:#fff}
+.foot-num{position:absolute;left:1215.9px;width:63.2px;top:694.2px;height:26.5px;display:flex;
+     align-items:center;justify-content:center;
+     font:700 var(--type-slide-number)/1 var(--font-core);color:var(--ink-600)}
+
+.lead{position:absolute;left:48.4px;top:98px;right:40px;margin:0;
+     font:700 var(--type-lead)/1.15 var(--font-core);color:var(--ink-1000)}
+.content{position:absolute;left:23px;right:23px;top:150px;bottom:30px}
+.content.nolead{top:92px}
+
+/* ======================================================== body type */
+.body{font:400 var(--type-body-3)/1.34 var(--font-core);color:var(--ink-1000)}
+ul.lec{list-style:none;margin:0;padding:0}
+ul.lec > li{position:relative;padding-left:24px;margin-bottom:14px;
+     font:400 var(--type-body-2)/1.25 var(--font-core);color:var(--ink-1000)}
+ul.lec > li::before{content:"\2022";position:absolute;left:2px;color:var(--ink-1000)}
+ul.lec ul{list-style:none;margin:6px 0 0;padding:0}
+ul.lec ul > li{position:relative;padding-left:28px;margin-bottom:5px;
+     font:400 var(--type-body-3)/1.25 var(--font-core)}
+ul.lec ul > li::before{content:"\2192";position:absolute;left:2px;font-family:var(--font-core)}
+p.def{margin:0 0 14px;font:400 var(--type-body-3)/1.34 var(--font-core);color:var(--ink-1000)}
+p.def > b{font-style:italic;font-weight:700}
+.red{color:var(--emphasis-red)}
+.dim{color:var(--ink-600)}
+.cap{margin:8px 0 0;font:400 19px/1.25 var(--font-core);color:var(--ink-600)}
+.sub-h{margin:0 0 8px;font:700 22px/1.2 var(--font-core);color:var(--navy-900)}
+
+/* equations (KaTeX) — navy keyline on the left marks the key result */
+.katex{font-size:1.1em;color:inherit}
+.eq{margin:0 0 8px;font:400 29px/1.45 var(--font-core);color:var(--ink-1000)}
+.eq.sm{font-size:25px}
+.eq .katex-display{margin:.2em 0;text-align:left}
+.eq .katex-display > .katex{text-align:left}
+.eqbox{border-left:var(--stroke-diagram) solid var(--navy-900);padding:6px 0 6px 20px;margin:0 0 16px}
+.eqbox .eq:last-child{margin-bottom:0}
+.eqlabel{display:inline-block;min-width:190px;font:700 21px/1 var(--font-core);color:var(--navy-900)}
+
+/* tables — hairline only, no fills */
+table.t{border-collapse:collapse;width:100%;font:400 21px/1.28 var(--font-core);color:var(--ink-1000)}
+table.t th{text-align:left;font-weight:700;color:var(--navy-900);padding:7px 14px 7px 0;
+     border-bottom:2px solid var(--navy-900);vertical-align:bottom}
+table.t td{padding:8px 14px 8px 0;border-bottom:1px solid var(--paper-200);vertical-align:middle}
+table.t.sm{font-size:19.5px}
+table.t tr:last-child td{border-bottom:none}
+
+/* layout helpers */
+.two{display:flex;gap:34px;align-items:flex-start}
+.two > *{flex:1;min-width:0}
+.fig{position:relative}
+.fig svg{display:block}
+.flab{position:absolute;font:400 22px/1 var(--font-core);color:var(--ink-900);white-space:nowrap}
+
+/* diagram blocks */
+.row{display:flex;align-items:center;justify-content:center}
+.blk{box-sizing:border-box;border-radius:var(--radius-block);border:var(--stroke-diagram) solid;
+     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+     padding:0 12px;text-align:center}
+.blk .nm{font:700 var(--type-diagram-ko)/1.05 var(--font-core);color:var(--ink-900)}
+.blk .en{font:400 var(--type-diagram-en)/1.15 var(--font-core);color:var(--ink-900)}
+.blk .sub{font:400 19px/1.2 var(--font-core);color:var(--ink-600)}
+.t-blue{background:var(--dia-blue-fill);border-color:var(--dia-blue-line)}
+.t-green{background:var(--dia-green-fill);border-color:var(--dia-green-line)}
+.t-orange{background:var(--dia-orange-fill);border-color:var(--dia-orange-line)}
+.t-purple{background:var(--dia-purple-fill);border-color:var(--dia-purple-line)}
+.abs{position:absolute}
+.arw{height:var(--stroke-arrow);background:var(--ink-900);position:relative;flex:0 0 auto}
+.arw::after{content:"";position:absolute;right:-16px;top:-9px;
+     border-left:17px solid var(--ink-900);border-top:13px solid transparent;border-bottom:13px solid transparent}
+.vline{width:var(--stroke-arrow);background:var(--ink-900);position:absolute}
+.hline{height:var(--stroke-arrow);background:var(--ink-900);position:absolute}
+.tri-d{position:absolute;width:0;height:0;border-top:17px solid var(--ink-900);
+     border-left:13px solid transparent;border-right:13px solid transparent}
+.op-oval{box-sizing:border-box;width:58px;height:58px;border:2px solid var(--ink-900);border-radius:50%;
+     display:flex;align-items:center;justify-content:center;font:400 34px/1 var(--font-core);color:var(--ink-900);
+     flex:0 0 auto}
+.op-txt{font:400 40px/1 var(--font-core);color:var(--ink-900);padding:0 16px}
+
+/* equation grid (slide: ten equations) */
+.eqgrid{display:grid;grid-template-columns:.9fr 1.1fr;column-gap:40px;row-gap:0}
+.eqgrid > div{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid var(--paper-200)}
+.eqgrid .n{flex:0 0 34px;font:700 22px/1 var(--font-core);color:var(--navy-900)}
+.eqgrid .k{flex:0 0 180px;font:400 19px/1.2 var(--font-core);color:var(--ink-600)}
+.eqgrid .m{font-size:22px;white-space:nowrap}
+
+/* textbook figures — placed at natural aspect, source named underneath */
+.tfig{display:flex;flex-direction:column;align-items:center}
+.tfig img{display:block;object-fit:contain}
+.tfig .src{margin-top:6px;font:400 16px/1.2 var(--font-core);color:var(--ink-600);text-align:center}
+
+p.code{margin:0 0 6px;font:400 19px/1.3 var(--font-mono);color:var(--navy-900);border-left:var(--stroke-diagram) solid var(--navy-200);padding:2px 0 2px 12px}
+.codebox{border-left:var(--stroke-diagram) solid var(--navy-200);padding:0 0 4px 14px;min-width:0}
+.codebox p.code{border:none;padding:0;margin:0;white-space:pre;font-size:15.5px;line-height:1.36;color:var(--ink-900)}
+.codebox p.code-file{margin:0 0 8px;font:700 16px/1.2 var(--font-core);color:var(--navy-700)}
+.code .cm{color:var(--dia-green-line)}
+
+p.def code{font:400 23px/1 var(--font-mono);color:var(--navy-900)}
+.qs p.def{font-size:var(--type-body-2);line-height:1.32;margin-bottom:24px}
+.qs .sub-h,.two .sub-h{font-size:24px;margin-bottom:12px}
+.codebox p.code{font-size:20px;line-height:1.4}
+
+/* ======================================================================= cover */
+.slide.cover{background:var(--navy-900)}
+.cover .rule{position:absolute;left:35.5px;width:1209px;height:8.25px;background:rgba(255,255,255,.6)}
+.cover .rule.top{top:59.1px}
+.cover .rule.bot{top:663.7px}
+.cover .mark-lg{position:absolute;left:1075.8px;top:460.9px;width:138px;height:137.6px;opacity:.5;
+     filter:grayscale(1) brightness(2.4) contrast(1.6)}
+.cover .title-box{position:absolute;left:36px;top:117.8px;width:1209px;height:228.8px;
+     display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.cover h1{margin:0;text-align:center;font:900 52px/1.02 var(--font-display);color:#fff}
+.cover .meta{position:absolute;left:35.5px;top:419px;width:960px;display:flex;flex-direction:column;
+     gap:2px;font:600 32px/1.1 var(--font-display);color:#fff}
+.cover .sub{position:absolute;left:35.5px;top:600px;width:1000px;
+     font:400 21px/1.35 var(--font-core);color:rgba(255,255,255,.75)}
+
+/* ======================================================================= print */
+@page{size:1280px 720px;margin:0}
+@media print{
+  html,body{background:#fff;height:auto}
+  #viewport{position:static;display:block;overflow:visible}
+  #deck{transform:none!important;width:1280px;height:auto}
+  .slide{position:relative;display:block!important;inset:auto;page-break-after:always;break-after:page}
+  #hud,#help{display:none}
+}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="deck">
+
+<!-- ====================================================================== 01 -->
+<section class="slide cover" data-title="Cover">
+  <div class="rule top"></div><div class="rule bot"></div>
+  <img class="mark-lg" src="assets/logo/smwu-logo-mark-mono.png" alt="">
+  <div class="title-box">
+    <h1>Midterm Exam · 중간고사<br>Imitation Learning and RL on PushT</h1>
+  </div>
+  <div class="meta"><div>Advanced Deep Learning</div><div>Department of Mechanical Engineering</div><div>Joo Yong Sim</div></div>
+  <div class="sub">시험 시간 100분 · 총점 100점 · 10문항 — 출제 범위: Learning to Push 강의자료 (59쪽)</div>
+</section>
+
+<!-- ====================================================================== 02 -->
+<section class="slide" data-title="Exam Overview">
+  <p class="lead">물리식 유도 · 수치 계산 · 코드 해석 · IL/RL 원리 이해를 평가합니다</p>
+  <div class="content">
+    <div class="row" style="margin-top:4px">
+      <div class="blk t-blue" style="width:262px;height:124px"><span class="nm">Part A · 40점</span><span class="en">Rigid Body Physics</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-orange" style="width:262px;height:124px"><span class="nm">Part B · 20점</span><span class="en">PushT Simulation</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-green" style="width:262px;height:124px"><span class="nm">Part C · 20점</span><span class="en">Imitation Learning</span></div>
+      <div class="arw" style="width:22px;margin-right:18px"></div>
+      <div class="blk t-purple" style="width:262px;height:124px"><span class="nm">Part D · 20점</span><span class="en">Reinforcement Learning</span></div>
+    </div>
+    <table class="t" style="margin-top:30px">
+      <tr><th style="width:300px">항목</th><th>내용</th></tr>
+      <tr><td>시험 시간 (Time)</td><td>100분</td></tr>
+      <tr><td>총점 (Total)</td><td>100점 · 10문항 (Part A 4문항, Part B–D 각 2문항)</td></tr>
+      <tr><td>출제 범위 (Scope)</td><td>Learning to Push: Imitation Learning and RL on PushT (강의자료 59쪽)</td></tr>
+    </table>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>규칙</b> : 계산기 사용 가능 · <span class="red">풀이 과정 필수</span> · 수치 답은 소수 셋째 자리까지</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 03 -->
+<section class="slide" data-title="Problem Map">
+  <p class="lead">10문항과 각 문항이 다루는 강의 슬라이드</p>
+  <div class="content">
+    <table class="t sm">
+      <tr><th style="width:110px">문항</th><th style="width:430px">주제</th><th style="width:90px">배점</th><th>관련 강의 슬라이드</th></tr>
+      <tr><td>A · 1</td><td>PD Control and Critical Damping</td><td>10</td><td>Substep: PD Pusher, Damping, Integration</td></tr>
+      <tr><td>A · 2</td><td>Contact Point Velocity</td><td>10</td><td>Step 4 · Velocity of a Point on a Rigid Body</td></tr>
+      <tr><td>A · 3</td><td>Normal Impulse and Angular Motion</td><td>12</td><td>Step 6 · Collision · Why Contact Height Matters</td></tr>
+      <tr><td>A · 4</td><td>Coulomb Friction Impulse</td><td>8</td><td>Coulomb Friction Impulse</td></tr>
+      <tr><td>B · 5</td><td>Floor Damping and Overshoot</td><td>10</td><td>Step 2 · Friction · Scripted Expert</td></tr>
+      <tr><td>B · 6</td><td>Physics Substep and Code Interpretation</td><td>10</td><td>Step 1 · Step 5 · Physics Inside One Control Step</td></tr>
+      <tr><td>C · 7</td><td>Behavior Cloning and Multimodality</td><td>10</td><td>Step 11 · The Multimodality Problem</td></tr>
+      <tr><td>C · 8</td><td>Diffusion Policy</td><td>10</td><td>Diffusion Policy (DDPM) in Three Steps</td></tr>
+      <tr><td>D · 9</td><td>Return, Value Function and Advantage</td><td>10</td><td>Steps 13–15 · Return, Value, Advantage</td></tr>
+      <tr><td>D · 10</td><td>PPO and BC Fine-tuning</td><td>10</td><td>Step 17 · PPO · RL from Scratch vs BC → RL</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ====================================================================== 04 -->
+<section class="slide" data-title="Problem 1 · PD Control and Critical Damping (10점)">
+  <p class="lead">PushT의 pusher는 PD controller에 의해 목표 위치로 움직인다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\mathbf a_P=K_p(\mathbf x^{*}-\mathbf x_P)-K_d\mathbf v_P\]</div>
+          <div class="eq sm">\[K_p=80,\qquad K_d=18\]</div>
+        </div>
+        <p class="def">목표 위치 \(x^{*}\)는 고정되어 있다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> 위치 오차 \(e=x_P-x^{*}\)에 대한 2차 미분방정식을 유도하시오.</p>
+        <p class="def"><b>(b) 3점</b> 자연진동수 \(\omega_n\)과 damping ratio \(\zeta\)를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Underdamped, critically damped, overdamped를 비교하고, <span class="red">\(\zeta\approx1\)을 선택하는 이유</span>를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Substep: PD Pusher, Damping, Integration</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 05 -->
+<section class="slide" data-title="Problem 2 · Contact Point Velocity (10점)">
+  <p class="lead">T 물체의 질량중심 속도와 각속도로 접촉점의 속도를 구한다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\mathbf v_G=(1.2,\,0.4)\ \mathrm{m/s},\quad \omega=2\ \mathrm{rad/s}\]</div>
+          <div class="eq sm">\[\mathbf r=(0.3,\,-0.5)\ \mathrm m\]</div>
+        </div>
+        <p class="def">\(\mathbf r\) : 질량중심에서 접촉점까지의 위치벡터</p>
+        <p class="def">(b)–(c) : \(\mathbf v_P=(2.0,\,0)\ \mathrm{m/s}\), \(\mathbf n=(1,\,0)\)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 4점</b> 접촉점의 속도 \(\mathbf v_C\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Pusher 속도가 \(\mathbf v_P\), normal vector가 \(\mathbf n\)일 때, normal relative velocity \(v_n\)을 계산하시오.</p>
+        <p class="def"><b>(c) 3점</b> 두 물체가 <span class="red">접근하는지 분리되는지</span> 판단하고 그 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 4 · Velocity of a Point on a Rigid Body · Contact Velocity and Normal Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 06 -->
+<section class="slide" data-title="Problem 3 · Normal Impulse and Angular Motion (12점)">
+  <p class="lead">정지한 T를 pusher가 \(\mathbf v_P=(1,0)\ \mathrm{m/s}\)로 민다 — kinematic pusher, 마찰 없음</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[m=1\ \mathrm{kg},\quad I_G=0.434\ \mathrm{kg\,m^2}\]</div>
+          <div class="eq sm">\[\mathbf r=(-0.25,\,-0.5)\ \mathrm m\]</div>
+          <div class="eq sm">\[\mathbf n=(1,0),\qquad e=0\]</div>
+        </div>
+        <p class="sub-h">Effective inverse mass</p>
+        <div class="eq sm">\[K_n=\frac1m+\frac{(\mathbf r\times\mathbf n)^2}{I_G}\]</div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Effective inverse mass \(K_n\)을 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Normal impulse \(j_n\)을 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> 충돌 후 T의 질량중심 속도와 각속도를 계산하시오.</p>
+        <p class="def"><b>(d) 2점</b> 접촉점이 <span class="red">질량중심 높이</span>에 있다면 회전운동이 어떻게 달라지는지 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 6 · A Collision: How Big Is the Impulse? · Why Contact Height Matters</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 07 -->
+<section class="slide" data-title="Problem 4 · Coulomb Friction Impulse (8점)">
+  <p class="lead">Normal impulse를 적용한 직후, 접선 방향으로 아직 미끄러지고 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">주어진 조건 (Given)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[v_t=1.5\ \mathrm{m/s},\quad K_t=0.75\ \mathrm{kg^{-1}}\]</div>
+          <div class="eq sm">\[\mu=0.4,\quad j_n=3\ \mathrm{N\,s}\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 2점</b> Sliding velocity를 완전히 없애는 이상적인 \(j_t^{*}\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> <span class="red">Coulomb friction limit</span>을 적용하여 실제 \(j_t\)를 구하시오.</p>
+        <p class="def"><b>(c) 3점</b> 접선 방향 상대속도가 완전히 0이 되는지 판단하고, 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Coulomb Friction Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 08 -->
+<section class="slide" data-title="Problem 5 · Floor Damping and Overshoot (10점)">
+  <p class="lead">T 물체가 바닥 위에서 \(v_0=0.9\ \mathrm{m/s}\)로 미끄러지고 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">Viscous damping 모델 (바닥 마찰)</p>
+        <div class="eqbox">
+          <div class="eq sm">\[\frac{dv}{dt}=-c_v\,v,\qquad c_v=3\ \mathrm{s^{-1}}\]</div>
+        </div>
+        <p class="def">(b) 이후 더 이상 외력이 작용하지 않는다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> \(v(t)\)를 구하고, \(t=0.5\ \mathrm s\)에서의 속도를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> T가 추가로 이동하는 총거리를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Scripted expert가 목표 위치에 가까워질수록 <span class="red">pusher의 움직임을 느리게</span> 만드는 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 2 · Friction Slows a Sliding Body · Scripted Expert</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 09 -->
+<section class="slide" data-title="Problem 6 · Physics Substep and Code Interpretation (10점)">
+  <p class="lead">PushT simulator의 일부 코드 — 한 frame을 여러 physics substep으로 나눈다</p>
+  <div class="content">
+    <div class="two">
+      <div class="codebox" style="flex:none;width:470px">
+        <p class="cap code-file">PushT simulator · advance()</p>
+        <p class="code">def advance(self, frame_dt):</p>
+        <p class="code">    n = max(1, int(round(</p>
+        <p class="code">        frame_dt / self.physics_dt</p>
+        <p class="code">    )))</p>
+        <p class="code">    self._j_sum[:] = 0.0</p>
+        <p class="code"> </p>
+        <p class="code">    for _ in range(n):</p>
+        <p class="code">        self.substep(self.physics_dt)</p>
+        <p class="code"> </p>
+        <p class="code">    F = self._j_sum / (n * self.physics_dt)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> <code>frame_dt</code> = 0.1 s, <code>physics_dt</code> = 0.005 s일 때 <code>substep()</code>은 몇 번 실행되는가?</p>
+        <p class="def"><b>(b) 3점</b> <code>substep()</code>이 semi-implicit Euler를 사용할 때, 위치와 속도 중 무엇을 먼저 업데이트하는가? 수식과 함께 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> <code>_j_sum</code> = \((0.6,\,0)\ \mathrm{N\,s}\)일 때 평균 contact force <code>F</code>를 계산하고, <span class="red">왜 impulse를 시간으로 나누는지</span> 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 1 · Newton's Law in Discrete Time · Step 5 · Impulse</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 10 -->
+<section class="slide" data-title="Problem 7 · Behavior Cloning and Multimodality (10점)">
+  <p class="lead">로봇은 T의 왼쪽 또는 오른쪽을 돌아서 목표에 접근할 수 있다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">같은 observation \(o\)에 대한 expert 행동</p>
+        <div class="eqbox">
+          <div class="eq sm">\[a_1=(-1,\,0),\qquad a_2=(1,\,0)\]</div>
+        </div>
+        <p class="def">각 행동은 50%의 확률로 선택되었다.</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Mean Squared Error (MSE)를 최소화하는 deterministic Behavior Cloning policy의 출력 \(\pi_\phi(o)\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> 계산된 행동이 실제 PushT task에서 실패할 수 있는 이유를 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> Diffusion Policy가 이러한 <span class="red">multimodality 문제</span>를 해결할 수 있는 이유를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 11 · Behavior Cloning and Its Weak Spot · The Multimodality Problem</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 11 -->
+<section class="slide" data-title="Problem 8 · Diffusion Policy (10점)">
+  <p class="lead">Action chunk에 noise를 더하고, network가 그 noise를 제거하는 법을 학습한다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">Forward diffusion</p>
+        <div class="eqbox">
+          <div class="eq sm">\[a^k=\sqrt{\overline{\alpha}_k}\,a^0+\sqrt{1-\overline{\alpha}_k}\,\epsilon\]</div>
+        </div>
+        <p class="def">\(\epsilon\sim\mathcal N(0,I)\)</p>
+        <p class="def">(a) : \(a^0=2,\ \ \overline{\alpha}_k=0.64,\ \ \epsilon=-1\)</p>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> 주어진 값으로 \(a^k\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> Diffusion Policy의 <span class="red">noise prediction loss</span>를 수식으로 나타내고, neural network가 무엇을 학습하는지 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> Diffusion Policy의 inference 과정과 일반적인 MLP Behavior Cloning의 inference 과정을 비교하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Diffusion Policy (DDPM) in Three Steps · Equation ↔ Code</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 12 -->
+<section class="slide" data-title="Problem 9 · Return, Value Function and Advantage (10점)">
+  <p class="lead">RL agent가 세 단계의 reward를 받고 episode가 종료된다</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:470px">
+        <p class="sub-h">(a) Reward와 discount</p>
+        <div class="eqbox">
+          <div class="eq sm">\[r_0=1,\quad r_1=2,\quad r_2=3,\quad \gamma=0.9\]</div>
+        </div>
+        <p class="def">\(t=2\) 이후 episode 종료</p>
+        <p class="sub-h">(b) 다음 상태</p>
+        <div class="eqbox">
+          <div class="eq sm">\[r_t=1,\quad V(s_t)=2,\quad V(s_{t+1})=3\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> Discounted return \(G_0\)를 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> TD error \(\delta_t\)를 계산하시오.</p>
+        <p class="def"><b>(c) 4점</b> Advantage \(A^\pi(s,a)\)의 의미를 설명하고, <span class="red">positive / negative advantage</span>가 policy update에 미치는 영향을 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 13 · Return · Step 14 · Value Function · Step 15 · Advantage and GAE</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 13 -->
+<section class="slide" data-title="Problem 10 · PPO and BC Fine-tuning (10점)">
+  <p class="lead">PPO는 probability ratio를 clipping한 objective를 사용한다 (\(\epsilon=0.2\))</p>
+  <div class="content">
+    <div class="two">
+      <div style="flex:none;width:600px">
+        <p class="sub-h">Clipped objective</p>
+        <div class="eqbox">
+          <div class="eq sm">\[L^{\mathrm{CLIP}}=\mathbb E\Big[\min\big(\rho_t\hat A_t,\ \operatorname{clip}(\rho_t,1-\epsilon,1+\epsilon)\,\hat A_t\big)\Big]\]</div>
+          <div class="eq sm">\[\rho_t=\frac{\pi_\phi(a_t\mid s_t)}{\pi_{\mathrm{old}}(a_t\mid s_t)}\]</div>
+        </div>
+      </div>
+      <div class="qs">
+        <p class="sub-h">문항 (Questions)</p>
+        <p class="def"><b>(a) 3점</b> \(\rho_t=1.5,\ \hat A_t=2\)일 때 clipped objective의 괄호 안 값을 계산하시오.</p>
+        <p class="def"><b>(b) 3점</b> PPO에서 probability ratio를 clipping하는 이유를 설명하시오.</p>
+        <p class="def"><b>(c) 4점</b> BC로 학습한 policy를 PPO로 fine-tuning하는 것이 <span class="red">처음부터 PPO를 학습하는 것보다 유리할 수 있는 이유</span>를 설명하시오.</p>
+      </div>
+    </div>
+    <div class="abs" style="left:0;right:0;bottom:12px">
+      <p class="def" style="margin:0"><b>관련 강의</b> : Step 17 · From Policy Gradient to PPO · RL from Scratch vs BC → RL</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================== 14 -->
+<section class="slide" data-title="Self-Grading Answer Sheet">
+  <p class="lead">정답은 먼저 공개하지 않습니다 — 직접 풀고 채점·해설을 요청하세요</p>
+  <div class="content">
+    <table class="t sm">
+      <tr><th style="width:110px">문항</th><th style="width:430px">주제</th><th style="width:90px">배점</th><th style="width:120px">득점</th><th>메모</th></tr>
+      <tr><td>A · 1</td><td>PD Control and Critical Damping</td><td>10</td><td></td><td></td></tr>
+      <tr><td>A · 2</td><td>Contact Point Velocity</td><td>10</td><td></td><td></td></tr>
+      <tr><td>A · 3</td><td>Normal Impulse and Angular Motion</td><td>12</td><td></td><td></td></tr>
+      <tr><td>A · 4</td><td>Coulomb Friction Impulse</td><td>8</td><td></td><td></td></tr>
+      <tr><td>B · 5</td><td>Floor Damping and Overshoot</td><td>10</td><td></td><td></td></tr>
+      <tr><td>B · 6</td><td>Physics Substep and Code Interpretation</td><td>10</td><td></td><td></td></tr>
+      <tr><td>C · 7</td><td>Behavior Cloning and Multimodality</td><td>10</td><td></td><td></td></tr>
+      <tr><td>C · 8</td><td>Diffusion Policy</td><td>10</td><td></td><td></td></tr>
+      <tr><td>D · 9</td><td>Return, Value Function and Advantage</td><td>10</td><td></td><td></td></tr>
+      <tr><td>D · 10</td><td>PPO and BC Fine-tuning</td><td>10</td><td></td><td></td></tr>
+      <tr><td><b>합계</b></td><td></td><td><b class="red">100</b></td><td></td><td></td></tr>
+    </table>
+  </div>
+</section>
+
+</div></div>
+
+<div id="hud"><b id="hud-n">1</b> / <span id="hud-t">22</span></div>
+<div id="help">← → navigate · O overview · F fullscreen · Ctrl+P print (PDF)</div>
+
+<script>
+(function(){
+  var deck   = document.getElementById('deck');
+  var slides = Array.prototype.slice.call(deck.querySelectorAll('.slide'));
+  var idx = 0;
+
+  // ---- inject slide chrome (title bar · mark · footer · number) ------------
+  var CREDIT = 'Sookmyung Women’s Univ. Autonomous Mechanical Systems Lab';
+  slides.forEach(function(s, i){
+    if (s.classList.contains('cover')) return;
+    var bar = document.createElement('div'); bar.className = 'bar';
+    var h2  = document.createElement('h2');  h2.textContent = s.dataset.title || '';
+    var mk  = document.createElement('img'); mk.className = 'mark'; mk.alt = '';
+    mk.src  = 'assets/logo/smwu-logo-mark-mono.png';
+    s.insertBefore(mk, s.firstChild);
+    s.insertBefore(h2, s.firstChild);
+    s.insertBefore(bar, s.firstChild);
+    var f  = document.createElement('div'); f.className  = 'foot';
+    var nb = document.createElement('div'); nb.className = 'foot-num-band';
+    var cr = document.createElement('div'); cr.className = 'foot-credit'; cr.textContent = CREDIT;
+    var nu = document.createElement('div'); nu.className = 'foot-num';    nu.textContent = String(i + 1);
+    s.appendChild(f); s.appendChild(nb); s.appendChild(cr); s.appendChild(nu);
+  });
+  document.getElementById('hud-t').textContent = String(slides.length);
+
+  // ---- math -----------------------------------------------------------------
+  function renderMath(){
+    if (!window.renderMathInElement) return false;
+    renderMathInElement(deck, {
+      delimiters: [{left:'\\[', right:'\\]', display:true}, {left:'\\(', right:'\\)', display:false}],
+      throwOnError: false
+    });
+    document.body.setAttribute('data-math', 'done');
+    return true;
+  }
+  window.addEventListener('DOMContentLoaded', renderMath);
+
+  // ---- fit to viewport --------------------------------------------------------
+  function fit(){
+    if (document.body.classList.contains('overview')) { deck.style.transform = 'none'; return; }
+    var s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    deck.style.transform = 'scale(' + s + ')';
+  }
+  function show(n){
+    idx = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function(s, i){ s.classList.toggle('is-active', i === idx); });
+    document.getElementById('hud-n').textContent = String(idx + 1);
+    if (document.body.classList.contains('overview')) slides[idx].scrollIntoView({block: 'nearest'});
+    if (location.hash !== '#' + (idx + 1)) history.replaceState(null, '', '#' + (idx + 1));
+  }
+  function toggleOverview(){ document.body.classList.toggle('overview'); fit(); show(idx); }
+
+  document.addEventListener('keydown', function(e){
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    switch (e.key) {
+      case 'ArrowRight': case 'PageDown': case ' ': case 'Enter': show(idx + 1); e.preventDefault(); break;
+      case 'ArrowLeft': case 'PageUp': case 'Backspace': show(idx - 1); e.preventDefault(); break;
+      case 'Home': show(0); e.preventDefault(); break;
+      case 'End':  show(slides.length - 1); e.preventDefault(); break;
+      case 'o': case 'O': toggleOverview(); e.preventDefault(); break;
+      case 'f': case 'F':
+        if (document.fullscreenElement) document.exitFullscreen();
+        else document.documentElement.requestFullscreen();
+        e.preventDefault(); break;
+      case 'Escape':
+        if (document.body.classList.contains('overview')) { toggleOverview(); e.preventDefault(); }
+        break;
+    }
+  });
+  deck.addEventListener('click', function(e){
+    if (!document.body.classList.contains('overview')) return;
+    var s = e.target.closest('.slide');
+    if (s) { toggleOverview(); show(slides.indexOf(s)); }
+  });
+  window.addEventListener('resize', fit);
+  window.addEventListener('hashchange', function(){
+    var n = parseInt(location.hash.slice(1), 10);
+    if (!isNaN(n)) show(n - 1);
+  });
+
+  var start = parseInt(location.hash.slice(1), 10);
+  fit();
+  show(isNaN(start) ? 0 : start - 1);
+  setTimeout(function(){ document.getElementById('help').classList.add('faded'); }, 6000);
+
+  // ---- layout export for the PPTX build (?export) -----------------------------
+  if (/(\?|&)export\b/.test(location.search)) {
+    var ex = document.createElement('script');
+    ex.src = '../tools/export_layout.js';
+    document.body.appendChild(ex);
+  }
+
+  // ---- overflow audit (?audit) ------------------------------------------------
+  if (/(\?|&)audit\b/.test(location.search)) {
+    setTimeout(function(){
+      var rows = [];
+      slides.forEach(function(s, i){
+        var was = s.style.display;
+        s.style.display = 'block';
+        var c = s.querySelector('.content');
+        var over = c ? Math.round(c.scrollHeight - c.clientHeight) : 0;
+        // absolutely-positioned footers inside .content: check they clear the other content
+        var kids = c ? Array.prototype.slice.call(c.children) : [];
+        var absK = kids.filter(function(k){ return k.classList.contains('abs') && k.style.bottom; });
+        var flow = kids.filter(function(k){ return getComputedStyle(k).position !== 'absolute'; });
+        var clash = 0;
+        absK.forEach(function(a){
+          var at = a.getBoundingClientRect().top;
+          flow.forEach(function(k){ clash = Math.max(clash, Math.round(k.getBoundingClientRect().bottom - at)); });
+        });
+        s.style.display = was;
+        rows.push({n: i + 1, t: s.dataset.title || 'Cover', over: over, clash: clash});
+      });
+      var bad = rows.filter(function(r){ return r.over > 1 || r.clash > 0; });
+      var box = document.createElement('pre');
+      box.id = 'audit';
+      box.style.cssText = 'position:fixed;inset:0;z-index:99;margin:0;padding:24px;' +
+        'background:#fff;color:#111;font:13px/1.55 Consolas,monospace;overflow:auto';
+      box.textContent = 'OVERFLOW AUDIT  —  ' + bad.length + ' / ' + rows.length + ' slides flagged\n\n' +
+        rows.map(function(r){
+          return ((r.over > 1 || r.clash > 0) ? '  BAD  ' : '   ok  ') + String(r.n).padStart(3) +
+                 '  over ' + String(r.over).padStart(4) + '  clash ' + String(r.clash).padStart(4) + '   ' + r.t;
+        }).join('\n');
+      document.body.appendChild(box);
+    }, 2500);
+  }
+})();
+</script>
+</body>
+</html>

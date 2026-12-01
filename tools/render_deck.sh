@@ -10,7 +10,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SLIDES="$HERE/../slides"
-DECK="ADL_2026_Dynamics.html"
+DECK="${DECK:-ADL_2026_Dynamics.html}"
 CH="/c/Program Files/Google/Chrome/Application/chrome.exe"
 URL="file:///$(cd "$SLIDES" && pwd -W | sed 's/ /%20/g')/$DECK"
 WHAT="${1:-all}"
@@ -45,7 +45,7 @@ if [[ $WHAT == pdf || $WHAT == all ]]; then
 fi
 
 if [[ $WHAT == export ]]; then
-  mkdir -p "$HERE/build"
-  "$CH" --headless=new --disable-gpu --allow-file-access-from-files --virtual-time-budget=20000     --dump-dom "$URL?export" 2>/dev/null > "$HERE/build/export_dom.html"
+  BUILD_DIR="${BUILD_DIR:-$HERE/build}"; mkdir -p "$BUILD_DIR"; export BUILD_DIR
+  "$CH" --headless=new --disable-gpu --allow-file-access-from-files --virtual-time-budget=20000     --dump-dom "$URL?export" 2>/dev/null > "$BUILD_DIR/export_dom.html"
   (cd "$HERE" && python extract_export.py)
 fi
